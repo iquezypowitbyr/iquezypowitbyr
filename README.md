@@ -12,3 +12,11 @@ Clone the repository and install the dependencies before running iquezypowitbyr 
 
 - Make sure the required tooling is available on your PATH.
 <!-- /docs:getting-started:bc622fbb -->
+
+<!-- docs:contributing:620368b0 -->
+## Contributing
+
+Contributions are welcome; small, well described changes are easiest to review.
+
+- Be responsive to review comments.
+<!-- /docs:contributing:620368b0 -->
